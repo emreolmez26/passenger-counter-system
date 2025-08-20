@@ -1,0 +1,252 @@
+/* PassengerCounter.css */
+.passenger-counter {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.error {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.video-upload-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.video-section {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.file-name {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #666;
+  word-break: break-all;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1976d2;
+}
+
+button:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.results-container {
+  background-color: #e8f5e9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.results-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.result-item {
+  flex: 1;
+  min-width: 200px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.result-item h3 {
+  margin-top: 0;
+  color: #555;
+  font-size: 18px;
+}
+
+.count {
+  font-size: 30px;
+  font-weight: bold;
+  color: #2196f3;
+  margin: 10px 0 0;
+}
+
+.total {
+  background-color: #e3f2fd;
+}
+
+.total .count {
+  color: #1565c0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .video-upload-container {
+    flex-direction: column;
+  }
+  
+  .video-section {
+    width: 100%;
+  }
+  
+  .results-grid {
+    flex-direction: column;
+  }
+}
+
+/* Backend durum göstergesi */
+.backend-status {
+  padding: 8px 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.backend-status.online {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.backend-status.offline {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.backend-status.error {
+  background-color: #fff8e1;
+  color: #f57f17;
+}
+
+.backend-status.checking {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+/* Durak bazlı sonuçlar tablosu */
+.stops-container {
+  margin-top: 30px;
+  background-color: #f3e5f5;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.stops-table {
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 100px;
+  background-color: #9c27b0;
+  color: white;
+  font-weight: bold;
+}
+
+.header-cell {
+  padding: 15px 10px;
+  text-align: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.header-cell:last-child {
+  border-right: none;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 100px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.table-cell {
+  padding: 12px 10px;
+  text-align: center;
+  border-right: 1px solid #e0e0e0;
+}
+
+.table-cell:last-child {
+  border-right: none;
+  font-weight: bold;
+  color: #9c27b0;
+}
+
+/* Responsive tasarım için durak tablosu */
+@media (max-width: 768px) {
+  .table-header, .table-row {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  
+  .header-cell, .table-cell {
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+    padding: 8px 10px;
+  }
+  
+  .header-cell::before, .table-cell::before {
+    content: attr(data-label);
+    font-weight: bold;
+    display: inline-block;
+    width: 120px;
+  }
+}
